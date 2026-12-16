@@ -10,3 +10,5 @@ I made all of the assets in this game myself, using some art software (I don't r
 Below are a few screenshots from various points in the game. I hope you enjoy!
 
 ![alt text](https://github.com/TheSleepingLion/Breathing-Metal/blob/main/Menu%20Screenshot.png)
+![alt text](https://github.com/TheSleepingLion/Breathing-Metal/blob/main/Main%20Office%20Screenshot.png)
+![alt text](https://github.com/TheSleepingLion/Breathing-Metal/blob/main/Secret%20Menu%20Screenshot.png)
